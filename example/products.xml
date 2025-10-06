@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Catalog>
+  <Category name="Electronics">
+    <Subcategory name="Phones">
+      <Item SKU="PHN-001">
+        <Name>Pixel 9</Name>
+        <Price>799</Price>
+        </Item>
+      <Item SKU="PHN-002">
+        <Name>iPhone 16</Name>
+        <Price>999</Price>
+        </Item>
+      </Subcategory>
+    <Subcategory name="Laptops">
+      <Item SKU="LAP-100">
+        <Name>ThinkPad X1</Name>
+        <Price>1399</Price>
+        </Item>
+      </Subcategory>
+    </Category>
+  <Category name="Home">
+    <Subcategory name="Kitchen">
+      <Item SKU="KIT-77">
+        <Name>Blender 5000</Name>
+        <Price>129</Price>
+        </Item>
+      </Subcategory>
+    </Category>
+  </Catalog>

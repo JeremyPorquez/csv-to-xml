@@ -1,0 +1,1 @@
+python main.py example/products.csv example/products.json --o example/products.xml

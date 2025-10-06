@@ -1,0 +1,16 @@
+{
+  "root": "Catalog",
+  "groups": [
+    { "by": "Category",   "tag": "Category",   "attr_name": "name" },
+    { "by": "Subcategory","tag": "Subcategory","attr_name": "name" }
+  ],
+  "row": {
+    "tag": "Item",
+    "attributes": ["SKU"],               
+    "elements": [
+      "Name",
+      { "tag": "Price", "column": "UnitPrice" }
+    ]
+  },
+  "pretty": true
+}
